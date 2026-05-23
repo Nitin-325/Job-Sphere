@@ -1,0 +1,308 @@
+/* ── App.css ─────────────────────────────────────────────── */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ── Reset & Base ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0d0e1a;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── Background ─── */
+.app-container {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 70% 60% at 20% 0%, rgba(102,126,234,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 80% 10%, rgba(118,75,162,0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 50% 90%, rgba(236,72,153,0.08) 0%, transparent 60%),
+    #0d0e1a;
+}
+
+/* ── Main Content ─── */
+.main-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+}
+
+/* ── Search Section ─── */
+.search-section {
+  margin-bottom: 32px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(255,255,255,0.06);
+  border: 1.5px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 6px 6px 6px 18px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  backdrop-filter: blur(12px);
+}
+
+.search-bar:focus-within {
+  border-color: rgba(102,126,234,0.6);
+  box-shadow: 0 0 0 3px rgba(102,126,234,0.12);
+}
+
+.search-icon {
+  color: rgba(255,255,255,0.35);
+  font-size: 1.1rem;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  padding: 8px 0;
+  min-width: 0;
+}
+
+.search-input::placeholder { color: rgba(255,255,255,0.3); }
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+  padding: 6px 8px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+.clear-btn:hover { color: rgba(255,255,255,0.8); }
+
+.search-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 22px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(102,126,234,0.3);
+  flex-shrink: 0;
+}
+
+.search-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(102,126,234,0.45);
+}
+
+.search-context {
+  margin-top: 10px;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-context span { color: #a5b4fc; font-weight: 600; }
+
+.clear-search-link {
+  background: none;
+  border: none;
+  color: #f9a8d4;
+  cursor: pointer;
+  font-size: 0.82rem;
+  text-decoration: underline;
+  padding: 0;
+}
+.clear-search-link:hover { color: #fff; }
+
+/* ── Section Header ─── */
+.section-header {
+  margin-bottom: 28px;
+}
+
+.section-header h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.section-header h1 i { color: #667eea; font-size: 1.4rem; }
+
+.results-count {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 3px 12px;
+  margin-left: 4px;
+}
+
+.section-sub {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.88rem;
+}
+
+/* ── Job Cards Grid ─── */
+.heropage {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 22px;
+}
+
+/* ── Scroll Sentinel ─── */
+.scroll-sentinel {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+}
+
+.load-more-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.45);
+  font-size: 0.88rem;
+}
+
+.end-of-results {
+  color: rgba(255,255,255,0.3);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.end-of-results i { color: #6ee7b7; }
+
+/* ── Spinner ─── */
+.spinner {
+  width: 42px;
+  height: 42px;
+  border: 3px solid rgba(102,126,234,0.2);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.spinner.small {
+  width: 28px;
+  height: 28px;
+  border-width: 2.5px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Status Container ─── */
+.status-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 80px 24px;
+  text-align: center;
+  color: rgba(255,255,255,0.45);
+}
+
+.status-container i {
+  font-size: 3rem;
+  color: rgba(102,126,234,0.5);
+}
+
+.status-container h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.7);
+}
+
+.status-container p {
+  max-width: 420px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ── Error Banner ─── */
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1.5px solid rgba(239, 68, 68, 0.3);
+  border-radius: 14px;
+  padding: 14px 20px;
+  margin-bottom: 24px;
+  color: #fca5a5;
+  font-size: 0.88rem;
+}
+
+.error-banner i { font-size: 1.2rem; color: #f87171; flex-shrink: 0; }
+.error-banner p { flex: 1; }
+
+.error-banner button {
+  background: rgba(239,68,68,0.2);
+  border: 1px solid rgba(239,68,68,0.4);
+  color: #fca5a5;
+  border-radius: 8px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.error-banner button:hover { background: rgba(239,68,68,0.35); }
+
+/* ── Primary Button ─── */
+.primary-btn {
+  padding: 11px 28px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(102,126,234,0.3);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(102,126,234,0.45);
+}
+
+/* ── Responsive ─── */
+@media (max-width: 768px) {
+  .main-content { padding: 20px 14px 60px; }
+  .heropage { grid-template-columns: 1fr; }
+  .section-header h1 { font-size: 1.25rem; }
+  .search-btn span { display: none; }
+}
