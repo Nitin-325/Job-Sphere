@@ -69,3 +69,6 @@ secrets.json
 *~
 *.bak
 *.orig
+
+# Ignore any text files that may contain notes or temporary data
+.txt
