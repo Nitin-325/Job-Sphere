@@ -288,6 +288,7 @@ const App = () => {
                 onToggleSave={handleToggleSave}
                 onExternalToggleSave={handleExternalToggleSave}
                 onDelete={handleDeleteJob}
+                animationDelay={`${Math.min(idx * 70, 350)}ms`}
               />
             ))}
           </div>

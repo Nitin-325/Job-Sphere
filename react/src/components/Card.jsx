@@ -5,7 +5,7 @@ const DEFAULT_LOGO = `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000
 const Card = ({
   id, guid, logo, company, postedTime, role, tags, salary, location,
   saved, applicationLink, isExternal, isManual,
-  onToggleSave, onExternalToggleSave, onDelete
+  onToggleSave, onExternalToggleSave, onDelete, animationDelay = '0ms'
 }) => {
 
   const handleApply = () => {
@@ -31,7 +31,7 @@ const Card = ({
   const imgSrc = logo && logo.trim() !== '' ? logo : DEFAULT_LOGO
 
   return (
-    <div className='card'>
+    <div className='card' style={{ animationDelay }}>
       {/* Top Row: Logo + Actions */}
       <div className="top">
         <div className="logo-wrap">

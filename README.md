@@ -91,7 +91,7 @@ This project displays job listings from an external source (`Himalayas.app`) and
 ### Backend
 
 1. Open a terminal and go to `backend/`.
-2. Run `npm install`.
+2. Run `npm install` & open `Xampp` Server.
 3. Create a `.env` file in `backend/` with values like:
 
 ```env
